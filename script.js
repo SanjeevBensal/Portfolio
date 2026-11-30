@@ -180,7 +180,7 @@ function goToProjectImage(direction){
   updateGallery();
 }
 
-document.querySelectorAll('#page-work .work-item').forEach(card => {
+document.querySelectorAll('#page-work .work-card').forEach(card => {
   card.addEventListener('click', () => openProjectModal(card));
   card.addEventListener('keydown', event => {
     if (event.key === 'Enter' || event.key === ' ') {
@@ -190,7 +190,7 @@ document.querySelectorAll('#page-work .work-item').forEach(card => {
   });
 });
 
-document.querySelectorAll('.cert-card').forEach(card => {
+document.querySelectorAll('.cert-card[data-cert-type]').forEach(card => {
   card.addEventListener('click', () => openCertProof(card));
   card.addEventListener('keydown', event => {
     if (event.key === 'Enter' || event.key === ' ') {

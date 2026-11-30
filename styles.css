@@ -138,6 +138,10 @@ section > * { max-width:100%; }
 
 /* Work grid */
 .work-grid { display:grid; grid-template-columns:repeat(12, minmax(0, 1fr)); gap:1rem; margin-top:clamp(2rem, 4vw, 3rem); }
+.page#page-home .featured-work-grid { grid-template-columns:1fr; }
+.featured-work-card { display:block; text-decoration:none; }
+.page#page-work .work-grid { grid-template-columns:repeat(auto-fit, minmax(min(100%, 260px), 1fr)); }
+.work-card { width:100%; min-width:0; }
 .work-item { border-radius:0.875rem; overflow:hidden; background:var(--surface); border:1px solid var(--border); cursor:none; position:relative; transition:transform .4s var(--ease-out),border-color .3s; min-width:0; }
 .work-item:hover { transform:translateY(-4px); border-color:var(--border-hover); }
 .work-item.large { grid-column:span 7; }
